@@ -2,6 +2,7 @@
 
 Every daily brief, newest first.
 
+- [2026-11-30](2026-11-30.md) · Shanghai Composite gained 1.89% to 3,674, about 2.0x a normal day's move
 - [2026-11-27](2026-11-27.md) · Shanghai Composite gained 3.73% to 3,606, about 4.0x a normal day's move
 - [2026-11-26](2026-11-26.md) · US 5s30s curve rose 6 bp to 61 bp, about 2.0x a normal day's move
 - [2026-11-25](2026-11-25.md) · US high-yield spread fell 13 bp to 363 bp, about 2.3x a normal day's move

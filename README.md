@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Fri 27 Nov 2026 · Shanghai Composite gained 3.73% to 3,606, about 4.0x a normal day's move**
+**Mon 30 Nov 2026 · Shanghai Composite gained 1.89% to 3,674, about 2.0x a normal day's move**
 
-- Copper gained 4.30% to 5.6975, about 2.4x a normal day's move.
-- US 5s30s curve rose 6 bp to 61 bp, about 2.0x a normal day's move.
-- Hang Seng gained 2.11% to 22,695, about 1.8x a normal day's move.
-- Gold gained 3.08% to 3,707, about 1.7x a normal day's move.
-- US high-yield spread rose 9 bp to 372 bp, about 1.6x a normal day's move.
+- Nasdaq 100 gained 2.61% to 26,726, about 1.8x a normal day's move.
+- S&P 500 gained 1.60% to 7,297, about 1.7x a normal day's move.
+- KOSPI gained 6.21% to 5,221, about 1.7x a normal day's move.
+- VIX lost 2.99 to 23.81, about 1.6x a normal day's move.
+- Euro AAA 2y rose 6 bp to 3.03%.
 
 **India**
 
-- Nifty 50 lost 0.81% to 25,676.
-- Sensex lost 0.80% to 83,650.
-- Nifty Bank lost 0.42% to 63,271.
-- India VIX lost 0.28 to 16.56.
+- Nifty 50 gained 1.33% to 25,949.
+- Sensex gained 1.51% to 84,596, about 1.6x a normal day's move.
+- Nifty Bank gained 1.64% to 64,074.
+- India VIX lost 0.36 to 16.19.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
