@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Mon 30 Nov 2026 · Shanghai Composite gained 1.89% to 3,674, about 2.0x a normal day's move**
+**Tue 01 Dec 2026 · US 30y Treasury rose 9 bp to 5.33%, about 2.3x a normal day's move**
 
-- Nasdaq 100 gained 2.61% to 26,726, about 1.8x a normal day's move.
-- S&P 500 gained 1.60% to 7,297, about 1.7x a normal day's move.
+- Shanghai Composite gained 1.89% to 3,674, about 2.0x a normal day's move.
+- US 10y Treasury rose 9 bp to 4.94%, about 2.0x a normal day's move.
+- US 5y Treasury rose 9 bp to 4.74%, about 1.8x a normal day's move.
+- US IG credit spread fell 2 bp to 97 bp, about 1.8x a normal day's move.
 - KOSPI gained 6.21% to 5,221, about 1.7x a normal day's move.
-- VIX lost 2.99 to 23.81, about 1.6x a normal day's move.
-- Euro AAA 2y rose 6 bp to 3.03%.
 
 **India**
 
-- Nifty 50 gained 1.33% to 25,949.
-- Sensex gained 1.51% to 84,596, about 1.6x a normal day's move.
-- Nifty Bank gained 1.64% to 64,074.
-- India VIX lost 0.36 to 16.19.
+- Nifty 50 lost 0.98% to 25,893.
+- Sensex lost 0.63% to 84,483.
+- Nifty Bank lost 0.96% to 64,168.
+- India VIX lost 0.39 to 15.77.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
