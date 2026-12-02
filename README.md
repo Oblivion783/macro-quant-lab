@@ -5,13 +5,13 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Tue 01 Dec 2026 · US 30y Treasury rose 9 bp to 5.33%, about 2.3x a normal day's move**
+**Thu 03 Dec 2026 · US 10y Treasury rose 13 bp to 5.06%, about 2.8x a normal day's move**
 
-- Shanghai Composite gained 1.89% to 3,674, about 2.0x a normal day's move.
-- US 10y Treasury rose 9 bp to 4.94%, about 2.0x a normal day's move.
-- US 5y Treasury rose 9 bp to 4.74%, about 1.8x a normal day's move.
-- US IG credit spread fell 2 bp to 97 bp, about 1.8x a normal day's move.
-- KOSPI gained 6.21% to 5,221, about 1.7x a normal day's move.
+- US 10y real yield (TIPS) rose 10 bp to 2.88%, about 2.6x a normal day's move.
+- US 5y Treasury rose 13 bp to 4.89%, about 2.5x a normal day's move.
+- US 30y Treasury rose 10 bp to 5.41%, about 2.5x a normal day's move.
+- US 2y Treasury rose 10 bp to 4.84%, about 2.0x a normal day's move.
+- FTSE 100 gained 1.29% to 10,924, about 1.7x a normal day's move.
 
 **India**
 
