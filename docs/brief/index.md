@@ -2,6 +2,7 @@
 
 Every daily brief, newest first.
 
+- [2026-12-04](2026-12-04.md) · FTSE 100 gained 1.29% to 10,924, about 1.7x a normal day's move
 - [2026-12-03](2026-12-03.md) · US 10y Treasury rose 13 bp to 5.06%, about 2.8x a normal day's move
 - [2026-12-01](2026-12-01.md) · US 30y Treasury rose 9 bp to 5.33%, about 2.3x a normal day's move
 - [2026-11-30](2026-11-30.md) · Shanghai Composite gained 1.89% to 3,674, about 2.0x a normal day's move

@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Thu 03 Dec 2026 · US 10y Treasury rose 13 bp to 5.06%, about 2.8x a normal day's move**
+**Fri 04 Dec 2026 · FTSE 100 gained 1.29% to 10,924, about 1.7x a normal day's move**
 
-- US 10y real yield (TIPS) rose 10 bp to 2.88%, about 2.6x a normal day's move.
-- US 5y Treasury rose 13 bp to 4.89%, about 2.5x a normal day's move.
-- US 30y Treasury rose 10 bp to 5.41%, about 2.5x a normal day's move.
-- US 2y Treasury rose 10 bp to 4.84%, about 2.0x a normal day's move.
-- FTSE 100 gained 1.29% to 10,924, about 1.7x a normal day's move.
+- UK 10y implied inflation rose 5 bp to 3.09%, about 1.6x a normal day's move.
+- Brent crude lost 5.40% to 90.18, about 1.5x a normal day's move.
+- US 10y breakeven fell 3 bp to 2.13%.
+- UK 10y gilt (zero coupon) rose 8 bp to 5.24%.
+- UK 20y gilt (zero coupon) rose 7 bp to 5.74%.
 
 **India**
 
-- Nifty 50 lost 0.98% to 25,893.
-- Sensex lost 0.63% to 84,483.
-- Nifty Bank lost 0.96% to 64,168.
-- India VIX lost 0.39 to 15.77.
+- Nifty 50 lost 0.86% to 25,670.
+- Sensex lost 1.01% to 83,631.
+- Nifty Bank lost 0.60% to 63,786.
+- India VIX gained 0.33 to 16.10.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
