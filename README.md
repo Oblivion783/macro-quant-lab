@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Fri 04 Dec 2026 · FTSE 100 gained 1.29% to 10,924, about 1.7x a normal day's move**
+**Mon 07 Dec 2026 · SOFR fell 6 bp to 3.93%, about 1.8x a normal day's move**
 
-- UK 10y implied inflation rose 5 bp to 3.09%, about 1.6x a normal day's move.
-- Brent crude lost 5.40% to 90.18, about 1.5x a normal day's move.
-- US 10y breakeven fell 3 bp to 2.13%.
-- UK 10y gilt (zero coupon) rose 8 bp to 5.24%.
-- UK 20y gilt (zero coupon) rose 7 bp to 5.74%.
+- Nasdaq 100 lost 2.59% to 26,895, about 1.8x a normal day's move.
+- VIX gained 3.21 to 21.67, about 1.7x a normal day's move.
+- S&P 500 lost 1.47% to 7,297, about 1.6x a normal day's move.
+- Euro AAA 10y fell 4 bp to 3.31%.
+- Euro AAA 2y fell 4 bp to 3.04%.
 
 **India**
 
-- Nifty 50 lost 0.86% to 25,670.
-- Sensex lost 1.01% to 83,631.
-- Nifty Bank lost 0.60% to 63,786.
-- India VIX gained 0.33 to 16.10.
+- Nifty 50 gained 0.21% to 25,753.
+- Sensex gained 0.14% to 83,917.
+- Nifty Bank lost 0.28% to 63,939.
+- India VIX gained 0.06 to 15.12.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
