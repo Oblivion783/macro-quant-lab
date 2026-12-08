@@ -2,6 +2,7 @@
 
 Every daily brief, newest first.
 
+- [2026-12-08](2026-12-08.md) · UK 20y gilt (zero coupon) fell 8 bp to 5.65%, about 1.5x a normal day's move
 - [2026-12-07](2026-12-07.md) · SOFR fell 6 bp to 3.93%, about 1.8x a normal day's move
 - [2026-12-04](2026-12-04.md) · FTSE 100 gained 1.29% to 10,924, about 1.7x a normal day's move
 - [2026-12-03](2026-12-03.md) · US 10y Treasury rose 13 bp to 5.06%, about 2.8x a normal day's move
