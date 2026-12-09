@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Tue 08 Dec 2026 · UK 20y gilt (zero coupon) fell 8 bp to 5.65%, about 1.5x a normal day's move**
+**Wed 09 Dec 2026 · US IG credit spread rose 2 bp to 96 bp, about 1.7x a normal day's move**
 
-- US 10y Treasury fell 7 bp to 5.01%, about 1.5x a normal day's move.
-- Copper gained 2.59% to 5.6105.
-- US 2y Treasury fell 7 bp to 4.79%.
-- US 5y Treasury fell 7 bp to 4.85%.
-- UK 10y gilt (zero coupon) fell 7 bp to 5.16%.
+- US high-yield spread rose 8 bp to 363 bp.
+- US 3m T-bill rose 3 bp to 4.37%.
+- USD/JPY gained 0.60% to 161.29.
+- Copper gained 2.23% to 5.6250.
+- UK 10y real yield fell 4 bp to 2.04%.
 
 **India**
 
-- Nifty 50 gained 0.05% to 25,935.
-- Sensex lost 0.08% to 84,407.
-- Nifty Bank lost 0.17% to 64,156.
-- India VIX lost 0.53 to 14.43.
+- Nifty 50 gained 0.11% to 25,963.
+- Sensex gained 0.10% to 84,493.
+- Nifty Bank gained 0.22% to 64,296.
+- India VIX was unchanged at 14.43.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
