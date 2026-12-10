@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Wed 09 Dec 2026 · US IG credit spread rose 2 bp to 96 bp, about 1.7x a normal day's move**
+**Thu 10 Dec 2026 · US 5y5y forward inflation fell 5 bp to 2.08%, about 2.0x a normal day's move**
 
-- US high-yield spread rose 8 bp to 363 bp.
-- US 3m T-bill rose 3 bp to 4.37%.
-- USD/JPY gained 0.60% to 161.29.
-- Copper gained 2.23% to 5.6250.
-- UK 10y real yield fell 4 bp to 2.04%.
+- US 2s10s curve fell 4 bp to 18 bp.
+- Dollar index gained 0.43% to 105.10.
+- US 10y breakeven fell 2 bp to 2.11%.
+- US IG credit spread fell 1 bp to 95 bp.
+- MOVE (rates vol) lost 3.84 to 84.90.
 
 **India**
 
-- Nifty 50 gained 0.11% to 25,963.
-- Sensex gained 0.10% to 84,493.
-- Nifty Bank gained 0.22% to 64,296.
-- India VIX was unchanged at 14.43.
+- Nifty 50 lost 0.94% to 25,719.
+- Sensex lost 0.64% to 83,968.
+- Nifty Bank lost 0.66% to 63,870.
+- India VIX gained 0.07 to 14.52.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->

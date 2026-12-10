@@ -2,6 +2,7 @@
 
 Every daily brief, newest first.
 
+- [2026-12-10](2026-12-10.md) · US 5y5y forward inflation fell 5 bp to 2.08%, about 2.0x a normal day's move
 - [2026-12-09](2026-12-09.md) · US IG credit spread rose 2 bp to 96 bp, about 1.7x a normal day's move
 - [2026-12-08](2026-12-08.md) · UK 20y gilt (zero coupon) fell 8 bp to 5.65%, about 1.5x a normal day's move
 - [2026-12-07](2026-12-07.md) · SOFR fell 6 bp to 3.93%, about 1.8x a normal day's move
