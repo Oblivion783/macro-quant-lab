@@ -1,14 +1,4 @@
 {
- "ran": "2026-12-10T14:28:59+00:00",
- "decoded": [
-  {
-   "bank": "fed",
-   "date": "2026-12-09",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "tone": 1.0,
-   "previous": "2026-10-28",
-   "delta": 0.0,
-   "changed": 6
-  }
- ]
+ "ran": "2026-12-11T15:09:44+00:00",
+ "decoded": []
 }
