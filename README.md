@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Fri 11 Dec 2026 · SOFR rose 24 bp to 4.15%, about 7.9x a normal day's move**
+**Mon 14 Dec 2026 · US 10y breakeven fell 4 bp to 2.09%, about 1.9x a normal day's move**
 
-- EUR/USD lost 0.93% to 1.0791, about 2.7x a normal day's move.
-- GBP/USD lost 0.98% to 1.2923, about 2.5x a normal day's move.
-- Brent crude lost 8.80% to 82.24, about 2.5x a normal day's move.
-- UK minus US 10y rose 10 bp to 20 bp, about 2.3x a normal day's move.
-- US 10y Treasury fell 9 bp to 4.92%, about 1.9x a normal day's move.
+- US high-yield spread rose 11 bp to 376 bp, about 1.9x a normal day's move.
+- US IG credit spread rose 2 bp to 97 bp, about 1.7x a normal day's move.
+- Euro AAA 2y fell 5 bp to 2.92%.
+- US 5y5y forward inflation fell 3 bp to 2.09%.
+- USD/CNH gained 0.13% to 6.6942.
 
 **India**
 
-- Nifty 50 gained 0.79% to 25,922.
-- Sensex gained 0.93% to 84,624.
-- Nifty Bank gained 1.07% to 64,553.
-- India VIX gained 0.33 to 14.85.
+- Nifty 50 gained 0.04% to 25,932.
+- Sensex lost 0.30% to 84,350.
+- Nifty Bank lost 0.25% to 64,392.
+- India VIX gained 0.12 to 14.97.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->

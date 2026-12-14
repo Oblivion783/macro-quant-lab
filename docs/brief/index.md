@@ -2,6 +2,7 @@
 
 Every daily brief, newest first.
 
+- [2026-12-14](2026-12-14.md) · US 10y breakeven fell 4 bp to 2.09%, about 1.9x a normal day's move
 - [2026-12-11](2026-12-11.md) · SOFR rose 24 bp to 4.15%, about 7.9x a normal day's move
 - [2026-12-10](2026-12-10.md) · US 5y5y forward inflation fell 5 bp to 2.08%, about 2.0x a normal day's move
 - [2026-12-09](2026-12-09.md) · US IG credit spread rose 2 bp to 96 bp, about 1.7x a normal day's move
