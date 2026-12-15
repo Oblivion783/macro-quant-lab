@@ -9,9 +9,9 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 
 - US IG credit spread rose 2 bp to 101 bp, about 1.7x a normal day's move.
 - USD/CNH gained 0.17% to 6.7058, about 1.5x a normal day's move.
-- GBP/USD lost 0.51% to 1.2851.
+- GBP/USD lost 0.52% to 1.2850.
 - Euro AAA 2s10s curve fell 3 bp to 22 bp.
-- Copper gained 1.94% to 5.3365.
+- Copper gained 2.05% to 5.3425.
 
 **India**
 
