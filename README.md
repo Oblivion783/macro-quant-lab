@@ -5,18 +5,18 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Mon 14 Dec 2026 · US 10y breakeven fell 4 bp to 2.09%, about 1.9x a normal day's move**
+**Wed 16 Dec 2026 · FTSE 100 lost 1.42% to 10,605, about 1.8x a normal day's move**
 
-- US high-yield spread rose 11 bp to 376 bp, about 1.9x a normal day's move.
-- US IG credit spread rose 2 bp to 97 bp, about 1.7x a normal day's move.
-- Euro AAA 2y fell 5 bp to 2.92%.
-- US 5y5y forward inflation fell 3 bp to 2.09%.
-- USD/CNH gained 0.13% to 6.6942.
+- US IG credit spread rose 2 bp to 101 bp, about 1.7x a normal day's move.
+- USD/CNH gained 0.17% to 6.7058, about 1.5x a normal day's move.
+- GBP/USD lost 0.51% to 1.2851.
+- Euro AAA 2s10s curve fell 3 bp to 22 bp.
+- Copper gained 1.94% to 5.3365.
 
 **India**
 
 - Nifty 50 gained 0.04% to 25,932.
-- Sensex lost 0.30% to 84,350.
+- Sensex was unchanged at 84,602.
 - Nifty Bank lost 0.25% to 64,392.
 - India VIX gained 0.12 to 14.97.
 
