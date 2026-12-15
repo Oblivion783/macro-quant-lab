@@ -10,35 +10,35 @@
    "id": "UST_3M",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
    "id": "UST_2Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
    "id": "UST_5Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
    "id": "UST_10Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
    "id": "UST_30Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
@@ -52,63 +52,63 @@
    "id": "UST_1M",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
    "id": "UST_6M",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
    "id": "UST_1Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
    "id": "UST_3Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
    "id": "UST_7Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
    "id": "UST_20Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
    "id": "US_10Y_REAL",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
    "id": "US_10Y_BE",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "US_5Y5Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
@@ -213,7 +213,7 @@
    "id": "IN_10Y_M",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-10-01",
+   "last_date": "2026-11-01",
    "frequency": "monthly"
   },
   {
@@ -360,14 +360,14 @@
    "id": "US_2S10S",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
    "id": "US_5S30S",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-14",
    "frequency": "daily"
   },
   {
