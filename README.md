@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Wed 16 Dec 2026 · FTSE 100 lost 1.42% to 10,605, about 1.8x a normal day's move**
+**Wed 16 Dec 2026 · US IG credit spread rose 2 bp to 101 bp, about 1.7x a normal day's move**
 
-- US IG credit spread rose 2 bp to 101 bp, about 1.7x a normal day's move.
-- USD/CNH gained 0.15% to 6.7043.
+- USD/CNH gained 0.19% to 6.7169, about 1.7x a normal day's move.
+- GBP/USD lost 0.66% to 1.2763, about 1.6x a normal day's move.
+- Dollar index gained 0.50% to 106.33, about 1.5x a normal day's move.
+- Hang Seng lost 1.68% to 21,957.
 - S&P 500 lost 1.30% to 6,893.
-- GBP/USD lost 0.51% to 1.2852.
-- Euro AAA 2s10s curve fell 3 bp to 22 bp.
 
 **India**
 
-- Nifty 50 gained 0.04% to 25,932.
-- Sensex was unchanged at 84,602.
-- Nifty Bank lost 0.25% to 64,392.
-- India VIX gained 0.12 to 14.97.
+- Nifty 50 lost 1.02% to 25,667.
+- Sensex lost 1.26% to 83,537.
+- Nifty Bank lost 1.77% to 63,251.
+- India VIX lost 0.39 to 14.58.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
