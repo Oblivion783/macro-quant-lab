@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-16",
+ "asof": "2026-12-17",
  "counts": {
   "ok": 55,
   "warn": 0,
@@ -10,105 +10,105 @@
    "id": "UST_3M",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "UST_2Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "UST_5Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "UST_10Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "UST_30Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "SOFR",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "UST_1M",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "UST_6M",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "UST_1Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "UST_3Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "UST_7Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "UST_20Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "US_10Y_REAL",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "US_10Y_BE",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-15",
+   "last_date": "2026-12-16",
    "frequency": "daily"
   },
   {
    "id": "US_5Y5Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-15",
+   "last_date": "2026-12-16",
    "frequency": "daily"
   },
   {
@@ -178,35 +178,35 @@
    "id": "NIFTY",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "SENSEX",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "BANKNIFTY",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "INDIAVIX",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "USDINR",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
@@ -220,28 +220,28 @@
    "id": "US_IG_OAS",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "US_HY_OAS",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "SPX",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-15",
+   "last_date": "2026-12-16",
    "frequency": "daily"
   },
   {
    "id": "NDX",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-15",
+   "last_date": "2026-12-16",
    "frequency": "daily"
   },
   {
@@ -262,28 +262,28 @@
    "id": "NIKKEI",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "HSI",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "SHCOMP",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "KOSPI",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
@@ -297,77 +297,77 @@
    "id": "MOVE",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-15",
+   "last_date": "2026-12-16",
    "frequency": "daily"
   },
   {
    "id": "DXY",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "EURUSD",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "GBPUSD",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "USDJPY",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "USDCNH",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "BRENT",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "GOLD",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "COPPER",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-16",
+   "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "US_2S10S",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
    "id": "US_5S30S",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "frequency": "daily"
   },
   {
