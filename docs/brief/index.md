@@ -2,6 +2,7 @@
 
 Every daily brief, newest first.
 
+- [2026-12-18](2026-12-18.md) · S&P 500 gained 3.19% to 7,197, about 3.3x a normal day's move
 - [2026-12-17](2026-12-17.md) · Copper gained 3.94% to 5.4285, about 2.2x a normal day's move
 - [2026-12-16](2026-12-16.md) · US IG credit spread rose 2 bp to 101 bp, about 1.7x a normal day's move
 - [2026-12-14](2026-12-14.md) · US 10y breakeven fell 4 bp to 2.09%, about 1.9x a normal day's move

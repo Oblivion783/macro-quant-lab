@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Thu 17 Dec 2026 · Copper gained 3.94% to 5.4285, about 2.2x a normal day's move**
+**Fri 18 Dec 2026 · S&P 500 gained 3.19% to 7,197, about 3.3x a normal day's move**
 
-- EUR/USD lost 0.73% to 1.0681, about 2.0x a normal day's move.
-- SOFR rose 6 bp to 4.20%, about 1.8x a normal day's move.
-- US IG credit spread rose 2 bp to 103 bp, about 1.7x a normal day's move.
-- Nikkei 225 gained 2.81% to 59,662.
-- GBP/USD lost 0.56% to 1.2769.
+- Nasdaq 100 gained 4.39% to 27,406, about 2.9x a normal day's move.
+- Euro AAA 2s10s curve rose 5 bp to 29 bp, about 2.2x a normal day's move.
+- US 10y breakeven rose 4 bp to 2.13%, about 1.9x a normal day's move.
+- VIX lost 3.39 to 20.38, about 1.8x a normal day's move.
+- Euro Stoxx 50 gained 1.72% to 6,051, about 1.6x a normal day's move.
 
 **India**
 
-- Nifty 50 lost 0.44% to 25,553.
-- Sensex lost 0.28% to 83,304.
-- Nifty Bank gained 0.10% to 63,315.
-- India VIX lost 0.09 to 14.49.
+- Nifty 50 gained 0.22% to 25,716.
+- Sensex gained 0.04% to 83,620.
+- Nifty Bank was unchanged at 63,583.
+- India VIX lost 0.62 to 13.88.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
