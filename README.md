@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Fri 18 Dec 2026 · S&P 500 gained 3.19% to 7,197, about 3.3x a normal day's move**
+**Mon 21 Dec 2026 · Euro AAA 2y rose 10 bp to 2.97%, about 2.4x a normal day's move**
 
-- Nasdaq 100 gained 4.39% to 27,406, about 2.9x a normal day's move.
-- Euro AAA 2s10s curve rose 5 bp to 29 bp, about 2.2x a normal day's move.
 - US 10y breakeven rose 4 bp to 2.13%, about 1.9x a normal day's move.
-- VIX lost 3.39 to 20.38, about 1.8x a normal day's move.
-- Euro Stoxx 50 gained 1.72% to 6,051, about 1.6x a normal day's move.
+- Euro AAA 2s10s curve fell 4 bp to 24 bp, about 1.8x a normal day's move.
+- Euro AAA 10y rose 6 bp to 3.21%, about 1.8x a normal day's move.
+- US 5y5y forward inflation rose 4 bp to 2.15%, about 1.6x a normal day's move.
+- VIX lost 2.99 to 17.39, about 1.5x a normal day's move.
 
 **India**
 
-- Nifty 50 gained 0.22% to 25,716.
-- Sensex gained 0.04% to 83,620.
-- Nifty Bank was unchanged at 63,583.
-- India VIX lost 0.62 to 13.88.
+- Nifty 50 lost 0.43% to 25,617.
+- Sensex lost 0.34% to 83,369.
+- Nifty Bank lost 1.08% to 63,217.
+- India VIX gained 0.47 to 13.86.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
