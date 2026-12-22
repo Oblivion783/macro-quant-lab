@@ -2,6 +2,7 @@
 
 Every daily brief, newest first.
 
+- [2026-12-22](2026-12-22.md) · US IG credit spread fell 2 bp to 97 bp, about 1.7x a normal day's move
 - [2026-12-21](2026-12-21.md) · Euro AAA 2y rose 10 bp to 2.97%, about 2.4x a normal day's move
 - [2026-12-18](2026-12-18.md) · S&P 500 gained 3.19% to 7,197, about 3.3x a normal day's move
 - [2026-12-17](2026-12-17.md) · Copper gained 3.94% to 5.4285, about 2.2x a normal day's move
