@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Tue 22 Dec 2026 · US IG credit spread fell 2 bp to 97 bp, about 1.7x a normal day's move**
+**Wed 23 Dec 2026 · Hang Seng gained 1.71% to 22,640**
 
-- US high-yield spread fell 6 bp to 365 bp.
-- Euro AAA 2s10s curve rose 2 bp to 27 bp.
-- US 3m T-bill rose 2 bp to 4.42%.
-- FTSE 100 gained 0.64% to 10,754.
-- US 5y5y forward inflation rose 2 bp to 2.17%.
+- US 3m T-bill rose 3 bp to 4.45%.
+- US high-yield spread fell 8 bp to 357 bp.
+- US 30y Treasury rose 4 bp to 5.41%.
+- Brent crude lost 3.53% to 90.59.
+- US 2y Treasury rose 5 bp to 4.86%.
 
 **India**
 
-- Nifty 50 lost 0.87% to 25,340.
-- Sensex lost 0.87% to 82,554.
-- Nifty Bank lost 1.32% to 62,074.
-- India VIX lost 0.03 to 13.59.
+- Nifty 50 gained 0.05% to 25,353.
+- Sensex lost 0.08% to 82,489.
+- Nifty Bank gained 0.58% to 62,434.
+- India VIX lost 0.29 to 13.30.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
