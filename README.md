@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Wed 23 Dec 2026 · Hang Seng gained 1.71% to 22,640**
+**Thu 24 Dec 2026 · USD/CNH lost 0.40% to 6.6862, about 3.6x a normal day's move**
 
-- US 3m T-bill rose 3 bp to 4.45%.
-- US high-yield spread fell 8 bp to 357 bp.
-- US 30y Treasury rose 4 bp to 5.41%.
-- Brent crude lost 3.53% to 90.59.
-- US 2y Treasury rose 5 bp to 4.86%.
+- FTSE 100 gained 0.97% to 10,907.
+- Copper gained 2.14% to 5.5270.
+- Euro Stoxx 50 gained 1.11% to 6,242.
+- Brent crude lost 3.35% to 87.61.
+- VIX lost 1.67 to 15.68.
 
 **India**
 
-- Nifty 50 gained 0.05% to 25,353.
-- Sensex lost 0.08% to 82,489.
-- Nifty Bank gained 0.58% to 62,434.
-- India VIX lost 0.29 to 13.30.
+- Nifty 50 lost 0.70% to 25,347.
+- Sensex lost 0.67% to 82,407.
+- Nifty Bank lost 0.01% to 62,984.
+- India VIX lost 0.16 to 13.14.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
