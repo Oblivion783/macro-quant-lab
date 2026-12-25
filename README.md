@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Thu 24 Dec 2026 · USD/CNH lost 0.40% to 6.6862, about 3.6x a normal day's move**
+**Fri 25 Dec 2026 · €STR rose 25 bp to 2.70%, about 11.2x a normal day's move**
 
-- FTSE 100 gained 0.97% to 10,907.
-- Copper gained 2.14% to 5.5270.
-- Euro Stoxx 50 gained 1.11% to 6,242.
-- Brent crude lost 3.35% to 87.61.
-- VIX lost 1.67 to 15.68.
+- EUR/USD gained 0.34% to 1.0711.
+- Dollar index lost 0.29% to 106.06.
+- US IG credit spread fell 1 bp to 96 bp.
+- Shanghai Composite lost 0.78% to 3,556.
+- US 5y5y forward inflation rose 2 bp to 2.18%.
 
 **India**
 
-- Nifty 50 lost 0.70% to 25,347.
-- Sensex lost 0.67% to 82,407.
-- Nifty Bank lost 0.01% to 62,984.
-- India VIX lost 0.16 to 13.14.
+- Nifty 50 lost 0.96% to 25,280.
+- Sensex lost 0.95% to 82,179.
+- Nifty Bank lost 0.02% to 62,977.
+- India VIX lost 0.41 to 12.66.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->

@@ -1,8 +1,8 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-25",
  "counts": {
-  "ok": 48,
-  "warn": 7,
+  "ok": 47,
+  "warn": 8,
   "fail": 0
  },
  "series": [
@@ -45,7 +45,7 @@
    "id": "SOFR",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-22",
+   "last_date": "2026-12-23",
    "frequency": "daily"
   },
   {
@@ -101,21 +101,21 @@
    "id": "US_10Y_BE",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-23",
+   "last_date": "2026-12-24",
    "frequency": "daily"
   },
   {
    "id": "US_5Y5Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-23",
+   "last_date": "2026-12-24",
    "frequency": "daily"
   },
   {
    "id": "UK_5Y",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 5 business days old (daily series)"
+    "stale: last value 2026-12-17 is 6 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
@@ -124,7 +124,7 @@
    "id": "UK_10Y",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 5 business days old (daily series)"
+    "stale: last value 2026-12-17 is 6 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
@@ -133,7 +133,7 @@
    "id": "UK_20Y",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 5 business days old (daily series)"
+    "stale: last value 2026-12-17 is 6 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
@@ -142,7 +142,7 @@
    "id": "UK_10Y_REAL",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 5 business days old (daily series)"
+    "stale: last value 2026-12-17 is 6 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
@@ -151,7 +151,7 @@
    "id": "UK_10Y_BE",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 5 business days old (daily series)"
+    "stale: last value 2026-12-17 is 6 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
@@ -160,28 +160,30 @@
    "id": "SONIA",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-21",
+   "last_date": "2026-12-22",
    "frequency": "daily"
   },
   {
    "id": "EUR_2Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-22",
+   "last_date": "2026-12-23",
    "frequency": "daily"
   },
   {
    "id": "EUR_10Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-22",
+   "last_date": "2026-12-23",
    "frequency": "daily"
   },
   {
    "id": "ESTR",
-   "status": "ok",
-   "issues": [],
-   "last_date": "2026-12-22",
+   "status": "warn",
+   "issues": [
+    "latest move is 169x a normal day: check the source before using it"
+   ],
+   "last_date": "2026-12-23",
    "frequency": "daily"
   },
   {
@@ -216,7 +218,7 @@
    "id": "USDINR",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-25",
    "frequency": "daily"
   },
   {
@@ -230,49 +232,49 @@
    "id": "US_IG_OAS",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-22",
+   "last_date": "2026-12-23",
    "frequency": "daily"
   },
   {
    "id": "US_HY_OAS",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-22",
+   "last_date": "2026-12-23",
    "frequency": "daily"
   },
   {
    "id": "SPX",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-23",
+   "last_date": "2026-12-24",
    "frequency": "daily"
   },
   {
    "id": "NDX",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-23",
+   "last_date": "2026-12-24",
    "frequency": "daily"
   },
   {
    "id": "SX5E",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-23",
+   "last_date": "2026-12-24",
    "frequency": "daily"
   },
   {
    "id": "FTSE",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-23",
+   "last_date": "2026-12-24",
    "frequency": "daily"
   },
   {
    "id": "NIKKEI",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-25",
    "frequency": "daily"
   },
   {
@@ -286,7 +288,7 @@
    "id": "SHCOMP",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-25",
    "frequency": "daily"
   },
   {
@@ -300,14 +302,14 @@
    "id": "VIX",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-23",
+   "last_date": "2026-12-24",
    "frequency": "daily"
   },
   {
    "id": "MOVE",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-22",
+   "last_date": "2026-12-24",
    "frequency": "daily"
   },
   {
@@ -321,28 +323,28 @@
    "id": "EURUSD",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-25",
    "frequency": "daily"
   },
   {
    "id": "GBPUSD",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-25",
    "frequency": "daily"
   },
   {
    "id": "USDJPY",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-25",
    "frequency": "daily"
   },
   {
    "id": "USDCNH",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-25",
    "frequency": "daily"
   },
   {
@@ -384,7 +386,7 @@
    "id": "UK_US_10Y",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 5 business days old (daily series)"
+    "stale: last value 2026-12-17 is 6 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
@@ -393,7 +395,7 @@
    "id": "UK_5S20S",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 5 business days old (daily series)"
+    "stale: last value 2026-12-17 is 6 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
@@ -402,7 +404,7 @@
    "id": "EUR_2S10S",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-22",
+   "last_date": "2026-12-23",
    "frequency": "daily"
   }
  ]
