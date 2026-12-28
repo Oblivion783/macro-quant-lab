@@ -2,6 +2,7 @@
 
 Every daily brief, newest first.
 
+- [2026-12-28](2026-12-28.md) · Hang Seng lost 1.18% to 22,429
 - [2026-12-25](2026-12-25.md) · €STR rose 25 bp to 2.70%, about 11.2x a normal day's move
 - [2026-12-24](2026-12-24.md) · USD/CNH lost 0.40% to 6.6862, about 3.6x a normal day's move
 - [2026-12-23](2026-12-23.md) · Hang Seng gained 1.71% to 22,640

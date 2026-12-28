@@ -1,14 +1,14 @@
-# Daily Macro Desk · Fri 25 Dec 2026
+# Daily Macro Desk · Mon 28 Dec 2026
 
-## €STR rose 25 bp to 2.70%, about 11.2x a normal day's move
+## Hang Seng lost 1.18% to 22,429
 
 ### Global markets
 
-- EUR/USD gained 0.34% to 1.0711.
-- Dollar index lost 0.29% to 106.06.
-- US IG credit spread fell 1 bp to 96 bp.
-- Shanghai Composite lost 0.78% to 3,556.
 - US 5y5y forward inflation rose 2 bp to 2.18%.
+- Brent crude lost 2.73% to 88.32.
+- S&P 500 gained 0.71% to 7,431.
+- Dollar index gained 0.23% to 106.31.
+- USD/JPY gained 0.29% to 162.41.
 - US 10y Treasury was unchanged at 5.02%.
 - UK 10y gilt (zero coupon) rose 7 bp to 5.04%.
 - Euro AAA 10y rose 2 bp to 3.30%.
@@ -17,11 +17,11 @@ The US 2s10s curve is flat at 17 bp. Credit: spreads wide versus the past year. 
 
 ### India
 
-- Nifty 50 lost 0.96% to 25,280.
-- Sensex lost 0.95% to 82,179.
-- Nifty Bank lost 0.02% to 62,977.
-- India VIX lost 0.41 to 12.66.
-- USD/INR gained 0.09% to 92.93.
+- Nifty 50 gained 0.11% to 25,308.
+- Sensex gained 0.33% to 82,450.
+- Nifty Bank gained 0.07% to 63,023.
+- India VIX gained 0.46 to 13.12.
+- USD/INR gained 0.49% to 93.39.
 - India 10y G-sec (monthly): 7.28% (latest monthly reading, 2026-11).
 
 ![US Treasury curve](assets/charts/ust_curve.png)
@@ -67,29 +67,29 @@ The US 2s10s curve is flat at 17 bp. Credit: spreads wide versus the past year. 
 | Nasdaq 100 | 28,004 | +0.50% | +2.18% | +6.83% | +0.1 | 2026-12-24 |
 | Euro Stoxx 50 | 6,257 | +0.25% | +3.40% | +4.22% | +0.7 | 2026-12-24 |
 | FTSE 100 | 10,938 | +0.28% | +3.22% | +4.50% | +1.6 | 2026-12-24 |
-| Nikkei 225 | 60,241 | -0.62% | -0.40% | +5.66% | -0.2 | 2026-12-25 |
-| Hang Seng | 22,697 | +0.46% | +3.77% | +2.15% | -1.7 | 2026-12-24 |
-| Shanghai Composite | 3,556 | -0.78% | -1.77% | +2.28% | -2.0 | 2026-12-25 |
-| KOSPI | 5,246 | +0.44% | +1.80% | +4.80% | -0.9 | 2026-12-24 |
+| Nikkei 225 | 60,010 | -0.39% | -2.33% | +2.21% | -0.2 | 2026-12-28 |
+| Hang Seng | 22,429 | -1.18% | +0.96% | -1.17% | -1.8 | 2026-12-28 |
+| Shanghai Composite | 3,554 | -0.11% | -1.95% | -1.46% | -2.0 | 2026-12-28 |
+| KOSPI | 5,137 | -2.09% | -2.90% | +4.50% | -1.0 | 2026-12-28 |
 | **Volatility** | | | | | | |
 | VIX | 14.82 | -0.86 | -5.56 | -11.54 | -1.0 | 2026-12-24 |
 | MOVE (rates vol) | 82.73 | -2.32 | -5.11 | -16.11 | +0.2 | 2026-12-24 |
 | **FX** | | | | | | |
-| Dollar index | 106.06 | -0.29% | +0.01% | +2.17% | +2.6 | 2026-12-24 |
-| EUR/USD | 1.0711 | +0.34% | -0.18% | -2.29% | -2.6 | 2026-12-25 |
-| GBP/USD | 1.2780 | +0.24% | -0.09% | -2.53% | -3.1 | 2026-12-25 |
-| USD/JPY | 161.94 | +0.08% | +0.28% | +1.68% | +1.4 | 2026-12-25 |
-| USD/CNH | 6.6874 | +0.02% | -0.35% | +0.19% | +0.4 | 2026-12-25 |
+| Dollar index | 106.31 | +0.23% | +0.14% | +2.21% | +2.7 | 2026-12-28 |
+| EUR/USD | 1.0697 | -0.13% | +0.16% | -2.50% | -2.6 | 2026-12-28 |
+| GBP/USD | 1.2778 | -0.02% | -0.04% | -2.51% | -3.0 | 2026-12-28 |
+| USD/JPY | 162.41 | +0.29% | +0.44% | +1.96% | +1.6 | 2026-12-28 |
+| USD/CNH | 6.6862 | -0.02% | -0.36% | +0.47% | +0.3 | 2026-12-28 |
 | **Commodities** | | | | | | |
-| Brent crude | 90.80 | +0.17% | +1.27% | -0.66% | -0.0 | 2026-12-24 |
-| Gold | 3,647 | +0.78% | -2.35% | +2.38% | -1.8 | 2026-12-24 |
-| Copper | 5.4550 | +0.81% | +0.80% | +1.72% | -1.6 | 2026-12-24 |
+| Brent crude | 88.32 | -2.73% | -2.53% | -7.46% | -0.2 | 2026-12-28 |
+| Gold | 3,620 | -0.73% | -0.43% | -0.54% | -1.8 | 2026-12-28 |
+| Copper | 5.4965 | +0.76% | +1.49% | -0.37% | -1.5 | 2026-12-28 |
 | **India** | | | | | | |
-| Nifty 50 | 25,280 | -0.96% | -1.48% | -0.27% | +0.9 | 2026-12-24 |
-| Sensex | 82,179 | -0.95% | -1.68% | -0.31% | +1.0 | 2026-12-24 |
-| Nifty Bank | 62,977 | -0.02% | -0.95% | +0.63% | +1.7 | 2026-12-24 |
-| India VIX | 12.66 | -0.41 | -1.50 | -5.04 | -0.6 | 2026-12-24 |
-| USD/INR | 92.93 | +0.09% | +0.69% | +0.13% | -0.5 | 2026-12-25 |
+| Nifty 50 | 25,308 | +0.11% | -0.99% | -1.17% | +0.9 | 2026-12-28 |
+| Sensex | 82,450 | +0.33% | -0.99% | -1.07% | +1.1 | 2026-12-28 |
+| Nifty Bank | 63,023 | +0.07% | +0.18% | -0.03% | +1.7 | 2026-12-28 |
+| India VIX | 13.12 | +0.46 | -0.49 | -3.43 | -0.5 | 2026-12-28 |
+| USD/INR | 93.39 | +0.49% | +1.18% | +1.02% | -0.3 | 2026-12-28 |
 | India 10y G-sec (monthly) | 7.28% | -11 bp | -11 bp | -11 bp | – | 2026-11-01 |
 
 <small>Data quality: 47 ok, 8 warnings, 0 failures. Check: UK_5Y, UK_10Y, UK_20Y, UK_10Y_REAL, UK_10Y_BE, ESTR, UK_US_10Y, UK_5S20S. Written by: template.</small>

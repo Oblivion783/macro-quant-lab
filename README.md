@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Fri 25 Dec 2026 · €STR rose 25 bp to 2.70%, about 11.2x a normal day's move**
+**Mon 28 Dec 2026 · Hang Seng lost 1.18% to 22,429**
 
-- EUR/USD gained 0.34% to 1.0711.
-- Dollar index lost 0.29% to 106.06.
-- US IG credit spread fell 1 bp to 96 bp.
-- Shanghai Composite lost 0.78% to 3,556.
 - US 5y5y forward inflation rose 2 bp to 2.18%.
+- Brent crude lost 2.73% to 88.32.
+- S&P 500 gained 0.71% to 7,431.
+- Dollar index gained 0.23% to 106.31.
+- USD/JPY gained 0.29% to 162.41.
 
 **India**
 
-- Nifty 50 lost 0.96% to 25,280.
-- Sensex lost 0.95% to 82,179.
-- Nifty Bank lost 0.02% to 62,977.
-- India VIX lost 0.41 to 12.66.
+- Nifty 50 gained 0.11% to 25,308.
+- Sensex gained 0.33% to 82,450.
+- Nifty Bank gained 0.07% to 63,023.
+- India VIX gained 0.46 to 13.12.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
