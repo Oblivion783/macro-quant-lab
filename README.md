@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Mon 28 Dec 2026 · Hang Seng lost 1.18% to 22,429**
+**Tue 29 Dec 2026 · USD/CNH lost 0.18% to 6.6744, about 1.5x a normal day's move**
 
-- US 5y5y forward inflation rose 2 bp to 2.18%.
-- Brent crude lost 2.73% to 88.32.
-- S&P 500 gained 0.71% to 7,431.
-- Dollar index gained 0.23% to 106.31.
-- USD/JPY gained 0.29% to 162.41.
+- MOVE (rates vol) gained 5.96 to 88.69.
+- USD/JPY gained 0.48% to 162.68.
+- Copper gained 1.60% to 5.4815.
+- Hang Seng gained 0.84% to 22,572.
+- Nikkei 225 gained 1.35% to 60,756.
 
 **India**
 
-- Nifty 50 gained 0.11% to 25,308.
-- Sensex gained 0.33% to 82,450.
-- Nifty Bank gained 0.07% to 63,023.
-- India VIX gained 0.46 to 13.12.
+- Nifty 50 lost 0.66% to 25,224.
+- Sensex lost 0.61% to 82,014.
+- Nifty Bank lost 0.86% to 62,849.
+- India VIX gained 0.06 to 13.01.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
