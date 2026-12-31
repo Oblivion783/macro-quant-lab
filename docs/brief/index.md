@@ -2,6 +2,7 @@
 
 Every daily brief, newest first.
 
+- [2026-12-31](2026-12-31.md) · Copper gained 16.21% to 6.3130, about 9.4x a normal day's move
 - [2026-12-30](2026-12-30.md) · US 3m T-bill rose 4 bp to 4.50%, about 1.9x a normal day's move
 - [2026-12-29](2026-12-29.md) · USD/CNH lost 0.18% to 6.6744, about 1.5x a normal day's move
 - [2026-12-28](2026-12-28.md) · Hang Seng lost 1.18% to 22,429

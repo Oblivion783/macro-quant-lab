@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Wed 30 Dec 2026 · US 3m T-bill rose 4 bp to 4.50%, about 1.9x a normal day's move**
+**Thu 31 Dec 2026 · Copper gained 16.21% to 6.3130, about 9.4x a normal day's move**
 
-- USD/CNH lost 0.17% to 6.6631.
-- Copper gained 2.12% to 5.4920.
-- US 5y5y forward inflation rose 3 bp to 2.20%.
-- Euro AAA 2s10s curve rose 3 bp to 30 bp.
-- EUR/USD lost 0.41% to 1.0632.
+- US 3m T-bill fell 3 bp to 4.47%.
+- US 5y5y forward inflation fell 3 bp to 2.17%.
+- US 2s10s curve rose 3 bp to 22 bp.
+- US 10y breakeven fell 2 bp to 2.16%.
+- EUR/USD lost 0.33% to 1.0594.
 
 **India**
 
-- Nifty 50 lost 0.04% to 25,264.
-- Sensex gained 0.05% to 82,220.
-- Nifty Bank gained 0.10% to 62,912.
-- India VIX lost 0.22 to 12.88.
+- Nifty 50 gained 0.06% to 25,093.
+- Sensex lost 0.02% to 81,529.
+- Nifty Bank lost 0.39% to 62,407.
+- India VIX gained 0.17 to 13.56.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
