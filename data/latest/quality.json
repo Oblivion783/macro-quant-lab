@@ -1,8 +1,8 @@
 {
- "asof": "2026-12-31",
+ "asof": "2027-01-01",
  "counts": {
-  "ok": 46,
-  "warn": 9,
+  "ok": 48,
+  "warn": 7,
   "fail": 0
  },
  "series": [
@@ -10,112 +10,112 @@
    "id": "UST_3M",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "UST_2Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "UST_5Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "UST_10Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "UST_30Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "SOFR",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "UST_1M",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "UST_6M",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "UST_1Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "UST_3Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "UST_7Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "UST_20Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "US_10Y_REAL",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "US_10Y_BE",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "frequency": "daily"
   },
   {
    "id": "US_5Y5Y",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "frequency": "daily"
   },
   {
    "id": "UK_5Y",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 10 business days old (daily series)"
+    "stale: last value 2026-12-17 is 11 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
@@ -124,7 +124,7 @@
    "id": "UK_10Y",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 10 business days old (daily series)"
+    "stale: last value 2026-12-17 is 11 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
@@ -133,7 +133,7 @@
    "id": "UK_20Y",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 10 business days old (daily series)"
+    "stale: last value 2026-12-17 is 11 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
@@ -142,7 +142,7 @@
    "id": "UK_10Y_REAL",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 10 business days old (daily series)"
+    "stale: last value 2026-12-17 is 11 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
@@ -151,18 +151,16 @@
    "id": "UK_10Y_BE",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 10 business days old (daily series)"
+    "stale: last value 2026-12-17 is 11 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
   },
   {
    "id": "SONIA",
-   "status": "warn",
-   "issues": [
-    "stale: last value 2026-12-24 is 5 business days old (daily series)"
-   ],
-   "last_date": "2026-12-24",
+   "status": "ok",
+   "issues": [],
+   "last_date": "2026-12-29",
    "frequency": "daily"
   },
   {
@@ -183,42 +181,42 @@
    "id": "ESTR",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "NIFTY",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-31",
+   "last_date": "2027-01-01",
    "frequency": "daily"
   },
   {
    "id": "SENSEX",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-31",
+   "last_date": "2027-01-01",
    "frequency": "daily"
   },
   {
    "id": "BANKNIFTY",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-31",
+   "last_date": "2027-01-01",
    "frequency": "daily"
   },
   {
    "id": "INDIAVIX",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-31",
+   "last_date": "2027-01-01",
    "frequency": "daily"
   },
   {
    "id": "USDINR",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-31",
+   "last_date": "2027-01-01",
    "frequency": "daily"
   },
   {
@@ -232,42 +230,42 @@
    "id": "US_IG_OAS",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "US_HY_OAS",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "SPX",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "frequency": "daily"
   },
   {
    "id": "NDX",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "frequency": "daily"
   },
   {
    "id": "SX5E",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "frequency": "daily"
   },
   {
    "id": "FTSE",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "frequency": "daily"
   },
   {
@@ -302,14 +300,14 @@
    "id": "VIX",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "frequency": "daily"
   },
   {
    "id": "MOVE",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "frequency": "daily"
   },
   {
@@ -323,28 +321,28 @@
    "id": "EURUSD",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-31",
+   "last_date": "2027-01-01",
    "frequency": "daily"
   },
   {
    "id": "GBPUSD",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-31",
+   "last_date": "2027-01-01",
    "frequency": "daily"
   },
   {
    "id": "USDJPY",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-31",
+   "last_date": "2027-01-01",
    "frequency": "daily"
   },
   {
    "id": "USDCNH",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-31",
+   "last_date": "2027-01-01",
    "frequency": "daily"
   },
   {
@@ -363,10 +361,8 @@
   },
   {
    "id": "COPPER",
-   "status": "warn",
-   "issues": [
-    "latest move is 10x a normal day: check the source before using it"
-   ],
+   "status": "ok",
+   "issues": [],
    "last_date": "2026-12-31",
    "frequency": "daily"
   },
@@ -374,21 +370,21 @@
    "id": "US_2S10S",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "US_5S30S",
    "status": "ok",
    "issues": [],
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "frequency": "daily"
   },
   {
    "id": "UK_US_10Y",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 10 business days old (daily series)"
+    "stale: last value 2026-12-17 is 11 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"
@@ -397,7 +393,7 @@
    "id": "UK_5S20S",
    "status": "warn",
    "issues": [
-    "stale: last value 2026-12-17 is 10 business days old (daily series)"
+    "stale: last value 2026-12-17 is 11 business days old (daily series)"
    ],
    "last_date": "2026-12-17",
    "frequency": "daily"

@@ -1,27 +1,27 @@
-# Daily Macro Desk · Thu 31 Dec 2026
+# Daily Macro Desk · Fri 01 Jan 2027
 
-## Copper gained 16.21% to 6.3130, about 9.4x a normal day's move
+## Copper gained 10.11% to 5.9815, about 5.9x a normal day's move
 
 ### Global markets
 
-- US 3m T-bill fell 3 bp to 4.47%.
-- US 5y5y forward inflation fell 3 bp to 2.17%.
-- US 2s10s curve rose 3 bp to 22 bp.
-- US 10y breakeven fell 2 bp to 2.16%.
-- EUR/USD lost 0.33% to 1.0594.
-- US 10y Treasury rose 3 bp to 5.07%.
+- MOVE (rates vol) gained 11.65 to 100.29, about 2.6x a normal day's move.
+- US 10y breakeven rose 4 bp to 2.20%, about 1.9x a normal day's move.
+- Dollar index gained 0.41% to 107.44.
+- EUR/USD lost 0.43% to 1.0552.
+- Brent crude gained 3.79% to 90.33.
+- US 10y Treasury fell 1 bp to 5.06%.
 - UK 10y gilt (zero coupon) rose 7 bp to 5.04%.
 - Euro AAA 10y rose 3 bp to 3.34%.
 
-The US 2s10s curve is flat at 22 bp. Credit: spreads wide versus the past year. Equity volatility looks normal. US 10-year breakeven inflation is between 2% and 2.5%.
+The US 2s10s curve is flat at 23 bp. Credit: spreads wide versus the past year. Equity volatility looks normal. US 10-year breakeven inflation is between 2% and 2.5%.
 
 ### India
 
-- Nifty 50 gained 0.06% to 25,093.
-- Sensex lost 0.02% to 81,529.
-- Nifty Bank lost 0.39% to 62,407.
-- India VIX gained 0.17 to 13.56.
-- USD/INR gained 0.20% to 93.76.
+- Nifty 50 gained 0.02% to 25,314.
+- Sensex gained 0.05% to 82,288.
+- Nifty Bank lost 0.01% to 62,956.
+- India VIX gained 0.03 to 13.40.
+- USD/INR lost 0.05% to 93.64.
 - India 10y G-sec (monthly): 7.28% (latest monthly reading, 2026-11).
 
 ![US Treasury curve](assets/charts/ust_curve.png)
@@ -33,65 +33,65 @@ The US 2s10s curve is flat at 22 bp. Credit: spreads wide versus the past year. 
 | | Level | 1d | 1w | 1m | z (1y) | As of |
 |---|---:|---:|---:|---:|---:|---|
 | **US rates** | | | | | | |
-| US 3m T-bill | 4.47% | -3 bp | +2 bp | +12 bp | +2.2 | 2026-12-29 |
-| US 2y Treasury | 4.85% | +0 bp | +0 bp | +16 bp | +1.5 | 2026-12-29 |
-| US 5y Treasury | 4.89% | +2 bp | +3 bp | +15 bp | +1.4 | 2026-12-29 |
-| US 10y Treasury | 5.07% | +3 bp | +5 bp | +13 bp | +1.4 | 2026-12-29 |
-| US 30y Treasury | 5.46% | +2 bp | +5 bp | +13 bp | +1.5 | 2026-12-29 |
-| SOFR | 4.21% | -1 bp | +4 bp | +23 bp | +3.0 | 2026-12-29 |
-| US 2s10s curve | 22 bp | +3 bp | +5 bp | -3 bp | -1.5 | 2026-12-29 |
-| US 5s30s curve | 57 bp | +0 bp | +2 bp | -2 bp | -1.1 | 2026-12-29 |
+| US 3m T-bill | 4.46% | -1 bp | +0 bp | +14 bp | +2.1 | 2026-12-30 |
+| US 2y Treasury | 4.83% | -2 bp | -3 bp | +9 bp | +1.4 | 2026-12-30 |
+| US 5y Treasury | 4.87% | -2 bp | +0 bp | +11 bp | +1.3 | 2026-12-30 |
+| US 10y Treasury | 5.06% | -1 bp | +3 bp | +13 bp | +1.3 | 2026-12-30 |
+| US 30y Treasury | 5.47% | +1 bp | +5 bp | +16 bp | +1.5 | 2026-12-30 |
+| SOFR | 4.20% | -1 bp | +1 bp | +17 bp | +2.9 | 2026-12-30 |
+| US 2s10s curve | 23 bp | +1 bp | +6 bp | +4 bp | -1.4 | 2026-12-30 |
+| US 5s30s curve | 60 bp | +3 bp | +5 bp | +5 bp | -1.0 | 2026-12-30 |
 | **UK rates** | | | | | | |
 | UK 5y gilt (zero coupon) | 4.65% | +7 bp | -12 bp | -36 bp | +0.6 | 2026-12-17 |
 | UK 10y gilt (zero coupon) | 5.04% | +7 bp | -5 bp | -34 bp | +0.3 | 2026-12-17 |
 | UK 20y gilt (zero coupon) | 5.61% | +6 bp | +2 bp | -26 bp | +0.0 | 2026-12-17 |
-| SONIA | 3.98% | -0.1 bp | -0.3 bp | -0.2 bp | +2.4 | 2026-12-24 |
+| SONIA | 3.99% | +0.1 bp | +0.1 bp | -0 bp | +2.4 | 2026-12-29 |
 | UK minus US 10y | 5 bp | -2 bp | -11 bp | -22 bp | -2.4 | 2026-12-17 |
 | UK 5s20s curve | 96 bp | -2 bp | +14 bp | +10 bp | -1.2 | 2026-12-17 |
 | **Euro rates** | | | | | | |
 | Euro AAA 2y | 3.03% | +2 bp | +3 bp | +1 bp | +1.1 | 2026-12-29 |
 | Euro AAA 10y | 3.34% | +3 bp | +6 bp | +3 bp | +0.9 | 2026-12-29 |
-| €STR | 2.70% | -0.7 bp | +25 bp | +26 bp | +2.5 | 2026-12-29 |
+| €STR | 2.70% | +0.1 bp | +0.2 bp | +25 bp | +2.4 | 2026-12-30 |
 | Euro AAA 2s10s curve | 31 bp | +0.8 bp | +3 bp | +2 bp | -1.2 | 2026-12-29 |
 | **Inflation** | | | | | | |
-| US 10y real yield (TIPS) | 2.89% | +2 bp | +3 bp | +10 bp | +1.6 | 2026-12-29 |
-| US 10y breakeven | 2.16% | -2 bp | -1 bp | +1 bp | -1.6 | 2026-12-30 |
-| US 5y5y forward inflation | 2.17% | -3 bp | +1 bp | +4 bp | -0.6 | 2026-12-30 |
+| US 10y real yield (TIPS) | 2.90% | +1 bp | +4 bp | +12 bp | +1.6 | 2026-12-30 |
+| US 10y breakeven | 2.20% | +4 bp | +3 bp | +5 bp | -1.2 | 2026-12-31 |
+| US 5y5y forward inflation | 2.18% | +1 bp | +0 bp | +5 bp | -0.5 | 2026-12-31 |
 | UK 10y real yield | 1.93% | +4 bp | -8 bp | -27 bp | +0.9 | 2026-12-17 |
 | UK 10y implied inflation | 3.11% | +3 bp | +2 bp | -6 bp | -0.9 | 2026-12-17 |
 | **Credit** | | | | | | |
-| US IG credit spread | 96 bp | +0 bp | -1 bp | -1 bp | +1.9 | 2026-12-29 |
-| US high-yield spread | 351 bp | -1 bp | -7 bp | -17 bp | +1.7 | 2026-12-29 |
+| US IG credit spread | 96 bp | +0 bp | +0 bp | +0 bp | +1.9 | 2026-12-30 |
+| US high-yield spread | 356 bp | +5 bp | +1 bp | -4 bp | +1.8 | 2026-12-30 |
 | **Equities** | | | | | | |
-| S&P 500 | 7,331 | -0.84% | -0.64% | -0.18% | +0.1 | 2026-12-30 |
-| Nasdaq 100 | 27,555 | -0.72% | -1.11% | +1.81% | -0.1 | 2026-12-30 |
-| Euro Stoxx 50 | 6,311 | +0.23% | +1.12% | +3.60% | +0.9 | 2026-12-30 |
-| FTSE 100 | 10,949 | +0.03% | +0.38% | +2.37% | +1.6 | 2026-12-30 |
+| S&P 500 | 7,266 | -0.90% | -2.22% | -1.08% | -0.1 | 2026-12-31 |
+| Nasdaq 100 | 27,264 | -1.06% | -2.64% | +0.74% | -0.2 | 2026-12-31 |
+| Euro Stoxx 50 | 6,301 | -0.17% | +0.70% | +3.43% | +0.8 | 2026-12-31 |
+| FTSE 100 | 10,960 | +0.11% | +0.20% | +2.48% | +1.7 | 2026-12-31 |
 | Nikkei 225 | 61,060 | +0.50% | +1.44% | +1.65% | -0.1 | 2026-12-30 |
 | Hang Seng | 22,774 | +0.22% | +0.34% | -0.56% | -1.5 | 2026-12-31 |
-| Shanghai Composite | 3,607 | +0.66% | +0.66% | -1.83% | -1.6 | 2026-12-31 |
+| Shanghai Composite | 3,611 | +0.76% | +0.76% | -1.73% | -1.6 | 2026-12-31 |
 | KOSPI | 5,178 | -1.16% | -0.87% | -0.83% | -0.9 | 2026-12-30 |
 | **Volatility** | | | | | | |
-| VIX | 16.82 | +1.27 | +1.14 | -5.14 | -0.5 | 2026-12-30 |
-| MOVE (rates vol) | 88.64 | -0.50 | +3.59 | -5.73 | +0.7 | 2026-12-30 |
+| VIX | 17.69 | +0.87 | +2.87 | -4.27 | -0.3 | 2026-12-31 |
+| MOVE (rates vol) | 100.29 | +11.65 | +17.56 | +5.92 | +1.5 | 2026-12-31 |
 | **FX** | | | | | | |
-| Dollar index | 107.00 | +0.00% | +0.89% | +2.50% | +2.8 | 2026-12-31 |
-| EUR/USD | 1.0594 | -0.33% | -0.75% | -3.10% | -2.8 | 2026-12-31 |
-| GBP/USD | 1.2696 | -0.28% | -0.42% | -3.05% | -3.2 | 2026-12-31 |
-| USD/JPY | 162.41 | -0.20% | +0.37% | +1.79% | +1.6 | 2026-12-31 |
-| USD/CNH | 6.6671 | +0.06% | -0.29% | +0.20% | -0.7 | 2026-12-31 |
+| Dollar index | 107.44 | +0.41% | +1.30% | +2.92% | +3.0 | 2026-12-31 |
+| EUR/USD | 1.0552 | -0.43% | -1.49% | -3.04% | -2.9 | 2027-01-01 |
+| GBP/USD | 1.2667 | -0.27% | -0.89% | -2.87% | -3.3 | 2027-01-01 |
+| USD/JPY | 162.55 | +0.08% | +0.37% | +1.84% | +1.6 | 2027-01-01 |
+| USD/CNH | 6.6670 | -0.00% | -0.30% | +0.04% | -0.7 | 2027-01-01 |
 | **Commodities** | | | | | | |
-| Brent crude | 87.54 | +0.59% | -3.59% | -8.49% | -0.3 | 2026-12-31 |
-| Gold | 3,576 | +1.20% | -1.94% | -2.45% | -1.9 | 2026-12-31 |
-| Copper | 6.3130 | +16.21% | +15.73% | +15.58% | +0.5 | 2026-12-31 |
+| Brent crude | 90.33 | +3.79% | -0.52% | -5.57% | -0.1 | 2026-12-31 |
+| Gold | 3,597 | +1.79% | -1.37% | -1.88% | -1.8 | 2026-12-31 |
+| Copper | 5.9815 | +10.11% | +9.65% | +9.51% | -0.3 | 2026-12-31 |
 | **India** | | | | | | |
-| Nifty 50 | 25,093 | +0.06% | -0.74% | -4.05% | +0.8 | 2026-12-31 |
-| Sensex | 81,529 | -0.02% | -0.79% | -4.11% | +0.9 | 2026-12-31 |
-| Nifty Bank | 62,407 | -0.39% | -0.91% | -3.67% | +1.5 | 2026-12-31 |
-| India VIX | 13.56 | +0.17 | +0.90 | -2.60 | -0.4 | 2026-12-31 |
-| USD/INR | 93.76 | +0.20% | +0.98% | +0.83% | -0.1 | 2026-12-31 |
+| Nifty 50 | 25,314 | +0.02% | +0.13% | -2.24% | +1.0 | 2027-01-01 |
+| Sensex | 82,288 | +0.05% | +0.13% | -2.60% | +1.1 | 2027-01-01 |
+| Nifty Bank | 62,956 | -0.01% | -0.03% | -1.89% | +1.7 | 2027-01-01 |
+| India VIX | 13.40 | +0.03 | +0.74 | -2.37 | -0.5 | 2027-01-01 |
+| USD/INR | 93.64 | -0.05% | +0.76% | +1.48% | -0.2 | 2027-01-01 |
 | India 10y G-sec (monthly) | 7.28% | -11 bp | -11 bp | -11 bp | – | 2026-11-01 |
 
-<small>Data quality: 46 ok, 9 warnings, 0 failures. Check: UK_5Y, UK_10Y, UK_20Y, UK_10Y_REAL, UK_10Y_BE, SONIA, COPPER, UK_US_10Y…. Written by: template.</small>
+<small>Data quality: 48 ok, 7 warnings, 0 failures. Check: UK_5Y, UK_10Y, UK_20Y, UK_10Y_REAL, UK_10Y_BE, UK_US_10Y, UK_5S20S. Written by: template.</small>
 
 *Personal research on public data. Not investment advice. Views are my own and not those of any employer. Numbers can be wrong; check the source before relying on them.*

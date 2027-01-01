@@ -5,20 +5,20 @@ A daily, public-data read of rates, credit, equities and FX, a central-bank deco
 ## Today's brief
 
 <!-- BRIEF:START -->
-**Thu 31 Dec 2026 · Copper gained 16.21% to 6.3130, about 9.4x a normal day's move**
+**Fri 01 Jan 2027 · Copper gained 10.11% to 5.9815, about 5.9x a normal day's move**
 
-- US 3m T-bill fell 3 bp to 4.47%.
-- US 5y5y forward inflation fell 3 bp to 2.17%.
-- US 2s10s curve rose 3 bp to 22 bp.
-- US 10y breakeven fell 2 bp to 2.16%.
-- EUR/USD lost 0.33% to 1.0594.
+- MOVE (rates vol) gained 11.65 to 100.29, about 2.6x a normal day's move.
+- US 10y breakeven rose 4 bp to 2.20%, about 1.9x a normal day's move.
+- Dollar index gained 0.41% to 107.44.
+- EUR/USD lost 0.43% to 1.0552.
+- Brent crude gained 3.79% to 90.33.
 
 **India**
 
-- Nifty 50 gained 0.06% to 25,093.
-- Sensex lost 0.02% to 81,529.
-- Nifty Bank lost 0.39% to 62,407.
-- India VIX gained 0.17 to 13.56.
+- Nifty 50 gained 0.02% to 25,314.
+- Sensex gained 0.05% to 82,288.
+- Nifty Bank lost 0.01% to 62,956.
+- India VIX gained 0.03 to 13.40.
 
 [Full brief, charts and table →](https://oblivion783.github.io/macro-quant-lab/) · [Archive](https://oblivion783.github.io/macro-quant-lab/brief/)
 <!-- BRIEF:END -->
